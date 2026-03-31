@@ -47,10 +47,4 @@ MediLink/
 └── README.md          # Project Documentation
 ```
 
-## 🧪 Future Roadmap
-- [ ] Integration with Wearable APIs (Apple Health/Google Fit)
-- [ ] AI-Powered Symptom Checking using LLMs
-- [ ] Multi-user profile support
 
----
-**Disclaimer:** *This application is for informational purposes only and does not constitute medical advice.*
